@@ -1,8 +1,0 @@
-<?xml version="1.0"?>
-<Foundry>
-<VM>
-<ClientMetaData>
-<clientMetaDataAttributes/>
-<HistoryEventList/></ClientMetaData>
-<VMId type="string">52 c0 a6 5f fb c3 f7 f8-ad ec 4c e6 c5 f6 b2 02</VMId>
-<vmxPathName type="string">ubuntu-22.04-aarch64.vmx</vmxPathName></VM></Foundry>
